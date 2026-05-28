@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tablet Formulation — Drug Case Study</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Background orbs -->
+<div class="bg-orb orb1"></div>
+<div class="bg-orb orb2"></div>
+<div class="bg-orb orb3"></div>
+
+<!-- Progress bar -->
+<div class="progress-bar" id="progress-bar"></div>
+
+<!-- ════════════════════════════════════════
+     PRESENTATION
+═════════════════════════════════════════ -->
+<div class="presentation">
+
+  <!-- ╔═══════════════════════════════╗
+       ║  SLIDE 1 — TITLE              ║
+       ╚═══════════════════════════════╝ -->
+  <div class="slide" id="slide-1">
+    <div class="slide-badge">PHARMA CASE STUDY</div>
+    <div class="slide-inner">
+      <div class="title-grid">
+
+        <!-- Text side -->
+        <div>
+          <div class="anim-in title-pill">Dosage Form · Tablet</div>
+          <h1 class="anim-in">
+            <span class="accent-word">Tablet</span><br>
+            Drug<br>Formulation
+          </h1>
+          <div class="line anim-in"></div>
+          <p class="anim-in" style="max-width:400px; font-size:1rem;">
+            A comprehensive case study covering formulation process,
+            excipient selection, stability evaluation, and manufacturing
+            challenges for solid oral dosage forms.
+          </p>
+          <div class="title-meta anim-in">
+            <div class="meta-item">
+              <div class="meta-label">Dosage Form</div>
+              <div class="meta-value">Compressed Tablet</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Route</div>
+              <div class="meta-value">Oral (PO)</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-label">Slides</div>
+              <div class="meta-value">7 of 7</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tablet illustration -->
+        <div class="tablet-visual anim-in">
+          <div class="ring ring1"></div>
+          <div class="ring ring2"></div>
+          <div class="ring ring3"></div>
+          <div class="tablet-svg-wrap">
+            <svg viewBox="0 0 220 220" width="220" height="220" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer tablet body -->
+              <ellipse cx="110" cy="110" rx="90" ry="60" fill="#1a2035" stroke="#e8c96b" stroke-width="2"/>
+              <!-- Coat layer -->
+              <ellipse cx="110" cy="110" rx="90" ry="60" fill="none" stroke="#e8c96b" stroke-width="1" stroke-dasharray="4 3" opacity="0.3"/>
+              <!-- Dividing score line -->
+              <line x1="110" y1="52" x2="110" y2="168" stroke="#e8c96b" stroke-width="1.5" opacity="0.5"/>
+              <!-- Inner layers (cross section) -->
+              <ellipse cx="110" cy="110" rx="72" ry="44" fill="#111a2e" stroke="#6be8c9" stroke-width="1" opacity="0.8"/>
+              <ellipse cx="110" cy="110" rx="52" ry="30" fill="#0d1424" stroke="#e86b8a" stroke-width="1" opacity="0.7"/>
+              <!-- Drug core -->
+              <ellipse cx="110" cy="110" rx="28" ry="16" fill="rgba(232,201,107,0.18)" stroke="#e8c96b" stroke-width="1.5"/>
+              <!-- Labels -->
+              <text x="110" y="115" text-anchor="middle" font-family="DM Mono, monospace" font-size="10" fill="#e8c96b" opacity="0.9">API CORE</text>
+              <!-- Layer labels -->
+              <text x="35" y="108" text-anchor="middle" font-family="DM Mono, monospace" font-size="7" fill="#6be8c9" opacity="0.7" transform="rotate(-10,35,108)">MATRIX</text>
+              <text x="185" y="108" text-anchor="middle" font-family="DM Mono, monospace" font-size="7" fill="#e86b8a" opacity="0.7" transform="rotate(10,185,108)">COAT</text>
+              <!-- Shine -->
+              <ellipse cx="85" cy="88" rx="22" ry="10" fill="white" opacity="0.04" transform="rotate(-10,85,88)"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ╔═══════════════════════════════╗
+       ║  SLIDE 2 — OVERVIEW           ║
+       ╚═══════════════════════════════╝ -->
+  <div class="slide" id="slide-2">
+    <div class="slide-badge">01 / OVERVIEW</div>
+    <div class="slide-inner slide-scroll">
+      <div class="anim-in eyebrow">Introduction</div>
+      <h2 class="anim-in">Why <span class="accent-word">Tablets?</span></h2>
+      <div class="line anim-in"></div>
+      <p class="anim-in" style="max-width:680px;">
+        Tablets are the most widely used oral dosage form globally, accounting for over
+        <strong style="color:var(--accent)">70%</strong> of all pharmaceutical preparations.
+        They offer unparalleled advantages in manufacturing, stability, and patient compliance.
+      </p>
+      <div class="overview-grid anim-in">
+        <div class="overview-card">
+          <div class="card-icon">💊</div>
+          <div class="card-title">Definition</div>
+          <div class="card-body">Solid unit dosage forms prepared by compression of a drug substance with suitable excipients into a flat or biconvex disc.</div>
+        </div>
+        <div class="overview-card">
+          <div class="card-icon">⚖️</div>
+          <div class="card-title">Advantages</div>
+          <div class="card-body">Accurate dosing, easy self-administration, long shelf life, cost-effective, portable, and suitable for large-scale production.</div>
+        </div>
+        <div class="overview-card">
+          <div class="card-icon">🔬</div>
+          <div class="card-title">Types</div>
+          <div class="card-body">Immediate release (IR), sustained release (SR), enteric coated (EC), orally disintegrating (ODT), chewable, effervescent.</div>
+        </div>
+        <div class="overview-card">
+          <div class="card-icon">🏭</div>
+          <div class="card-title">Scale</div>
+          <div class="card-body">Manufactured at industrial scale using rotary tablet presses capable of producing 500,000–1 million tablets/hour.</div>
+        </div>
+        <div class="overview-card">
+          <div class="card-icon">📋</div>
+          <div class="card-title">Regulatory</div>
+          <div class="card-body">Must comply with USP/BP/IP pharmacopoeia standards, ICH Q1 stability guidelines, and cGMP manufacturing practices.</div>
+        </div>
+        <div class="overview-card">
+          <div class="card-icon">🎯</div>
+          <div class="card-title">Case Drug</div>
+          <div class="card-body">Metformin HCl 500 mg IR Tablet — first-line treatment for Type 2 Diabetes. BCS Class III (high solubility, low permeability).</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ╔═══════════════════════════════╗
+       ║  SLIDE 3 — FORMULATION PROCESS║
+       ╚═══════════════════════════════╝ -->
+  <div class="slide" id="slide-3">
+    <div class="slide-badge">02 / PROCESS</div>
+    <div class="slide-inner slide-scroll">
+      <div class="anim-in eyebrow">Manufacturing</div>
+      <h2 class="anim-in">Formulation <span class="accent-word">Process</span></h2>
+      <div class="line anim-in"></div>
+
+      <!-- Flow diagram -->
+      <div class="process-flow anim-in">
+        <div class="step-block">
+          <div class="step-num">1</div>
+          <div class="step-label">Pre-formulation</div>
+          <div class="step-desc">API characterization: solubility, melting point, polymorphism, hygroscopicity, pKa</div>
+        </div>
+        <div class="step-block">
+          <div class="step-num">2</div>
+          <div class="step-label">Mixing</div>
+          <div class="step-desc">Blend API with filler, binder, disintegrant in V-blender or bin blender</div>
+        </div>
+        <div class="step-block">
+          <div class="step-num">3</div>
+          <div class="step-label">Granulation</div>
+          <div class="step-desc">Wet or dry granulation to improve flowability and compressibility</div>
+        </div>
+        <div class="step-block">
+          <div class="step-num">4</div>
+          <div class="step-label">Drying</div>
+          <div class="step-desc">Fluid bed dryer or tray dryer; target LOD ≤ 2.0%</div>
+        </div>
+        <div class="step-block">
+          <div class="step-num">5</div>
+          <div class="step-label">Compression</div>
+          <div class="step-desc">Rotary tablet press; control hardness, thickness, weight variation</div>
+        </div>
+        <div class="step-block">
+          <div class="step-num">6</div>
+          <div class="step-label">Coating</div>
+          <div class="step-desc">Film coat applied in perforated drum; 2–5% weight gain</div>
+        </div>
+        <div class="step-block">
+          <div class="step-num">7</div>
+          <div class="step-label">QC &amp; Pack</div>
+          <div class="step-desc">In-process &amp; final QC, then strip/blister packaging with desiccant</div>
+        </div>
+      </div>
+
+      <!-- Methods grid -->
+      <div class="method-grid anim-in">
+        <div class="method-card">
+          <h3>🌊 Wet Granulation</h3>
+          <ul>
+            <li>Best for metformin HCl</li>
+            <li>Binder solution added to powder blend</li>
+            <li>Kneaded → screened → dried → milled</li>
+            <li>Improves flowability &amp; content uniformity</li>
+          </ul>
+        </div>
+        <div class="method-card">
+          <h3>❄️ Dry Granulation</h3>
+          <ul>
+            <li>Used for moisture-sensitive APIs</li>
+            <li>Roller compaction → slugging</li>
+            <li>No liquid binder required</li>
+            <li>Lower energy consumption</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ╔═══════════════════════════════╗
+       ║  SLIDE 4 — EXCIPIENTS         ║
+       ╚═══════════════════════════════╝ -->
+  <div class="slide" id="slide-4">
+    <div class="slide-badge">03 / EXCIPIENTS</div>
+    <div class="slide-inner slide-scroll">
+      <div class="anim-in eyebrow">Formulation Components</div>
+      <h2 class="anim-in">Excipients <span class="accent-word">Used</span></h2>
+      <div class="line anim-in"></div>
+      <p class="anim-in" style="margin-bottom:4px; font-size:0.88rem;">
+        Metformin HCl 500 mg IR Tablet — complete excipient profile per unit dose
+      </p>
+
+      <div class="table-wrap anim-in">
+        <table>
+          <thead>
+            <tr>
+              <th>Excipient</th>
+              <th>Category</th>
+              <th>% w/w</th>
+              <th>Function</th>
+              <th>Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong style="color:var(--accent)">Metformin HCl</strong></td>
+              <td><span class="tag">API</span></td>
+              <td>~72%</td>
+              <td>Active pharmaceutical ingredient; lowers blood glucose</td>
+              <td>Glucophage®</td>
+            </tr>
+            <tr>
+              <td>Microcrystalline Cellulose</td>
+              <td><span class="tag">Filler/Binder</span></td>
+              <td>10–15%</td>
+              <td>Bulking agent; improves compressibility and binding</td>
+              <td>Avicel PH-102</td>
+            </tr>
+            <tr>
+              <td>Povidone (PVP)</td>
+              <td><span class="tag">Binder</span></td>
+              <td>2–4%</td>
+              <td>Granulation binder; holds particles together</td>
+              <td>Kollidon K-30</td>
+            </tr>
+            <tr>
+              <td>Croscarmellose Sodium</td>
+              <td><span class="tag">Disintegrant</span></td>
+              <td>2–4%</td>
+              <td>Promotes rapid tablet break-up upon ingestion (&lt;30 min)</td>
+              <td>Ac-Di-Sol®</td>
+            </tr>
+            <tr>
+              <td>Magnesium Stearate</td>
+              <td><span class="tag">Lubricant</span></td>
+              <td>0.5–1%</td>
+              <td>Reduces friction during compression; prevents sticking</td>
+              <td>Hydra-Mag®</td>
+            </tr>
+            <tr>
+              <td>Colloidal Silicon Dioxide</td>
+              <td><span class="tag">Glidant</span></td>
+              <td>0.1–0.5%</td>
+              <td>Improves powder flow in hopper and feed frame</td>
+              <td>Aerosil 200</td>
+            </tr>
+            <tr>
+              <td>Hypromellose (HPMC)</td>
+              <td><span class="tag">Film Coat</span></td>
+              <td>2–3%</td>
+              <td>Coating polymer; masks taste, protects core, aids swallowing</td>
+              <td>Opadry® II White</td>
+            </tr>
+            <tr>
+              <td>Titanium Dioxide</td>
+              <td><span class="tag">Colorant</span></td>
+              <td>0.5–1%</td>
+              <td>Opacifier in coat; provides white appearance, UV protection</td>
+              <td>Kronos 2310</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ╔═══════════════════════════════╗
+       ║  SLIDE 5 — STABILITY          ║
+       ╚═══════════════════════════════╝ -->
+  <div class="slide" id="slide-5">
+    <div class="slide-badge">04 / STABILITY</div>
+    <div class="slide-inner slide-scroll">
+      <div class="anim-in eyebrow">ICH Q1 Guidelines</div>
+      <h2 class="anim-in">Stability <span class="accent-word">Factors</span></h2>
+      <div class="line anim-in"></div>
+
+      <div class="stability-layout anim-in">
+        <!-- Left: Factors -->
+        <div class="factor-list">
+          <div class="factor-item">
+            <div class="factor-icon">🌡️</div>
+            <div class="factor-text">
+              <h3>Temperature</h3>
+              <p>Chemical degradation rates double every 10°C rise (Arrhenius). ICH specifies 25°C/60% RH (Zone II), 30°C/65% RH (Zone IVa), 40°C/75% RH (accelerated).</p>
+            </div>
+          </div>
+          <div class="factor-item">
+            <div class="factor-icon">💧</div>
+            <div class="factor-text">
+              <h3>Moisture / Humidity</h3>
+              <p>Hygroscopic metformin HCl absorbs moisture causing hydrolysis and caking. Moisture barrier blister packs (Alu-Alu) are critical.</p>
+            </div>
+          </div>
+          <div class="factor-item">
+            <div class="factor-icon">☀️</div>
+            <div class="factor-text">
+              <h3>Light (Photolysis)</h3>
+              <p>UV/visible light can catalyze oxidative degradation. TiO₂ in film coat provides photostability. ICH Q1B photo-stability studies required.</p>
+            </div>
+          </div>
+          <div class="factor-item">
+            <div class="factor-icon">🧪</div>
+            <div class="factor-text">
+              <h3>pH &amp; Compatibility</h3>
+              <p>Incompatibility between MgSt (lubricant) and API can occur if over-mixed. Stress testing at pH 1.2, 4.5, 6.8 simulates GI conditions.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Shelf life chart + Storage -->
+        <div class="stability-chart-wrap">
+          <div class="stability-chart-title">Degradation Risk by Condition</div>
+          <div>
+            <div class="bar-row">
+              <div class="bar-label">High Temp (40°C)</div>
+              <div class="bar-track"><div class="bar-fill gold" data-width="85%"></div></div>
+              <div class="bar-val">High</div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">High Humidity</div>
+              <div class="bar-track"><div class="bar-fill teal" data-width="78%"></div></div>
+              <div class="bar-val">High</div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">UV Light</div>
+              <div class="bar-track"><div class="bar-fill rose" data-width="52%"></div></div>
+              <div class="bar-val">Mod</div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">Oxidation</div>
+              <div class="bar-track"><div class="bar-fill gold" data-width="40%"></div></div>
+              <div class="bar-val">Low</div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-label">pH (Hydrolysis)</div>
+              <div class="bar-track"><div class="bar-fill teal" data-width="35%"></div></div>
+              <div class="bar-val">Low</div>
+            </div>
+          </div>
+
+          <div style="margin-top:20px;">
+            <div class="stability-chart-title">Recommended Storage</div>
+            <div class="storage-grid">
+              <div class="storage-box">
+                <div class="icon">🌡️</div>
+                <div class="label">Temperature</div>
+                <div class="value">≤ 25°C</div>
+              </div>
+              <div class="storage-box">
+                <div class="icon">💧</div>
+                <div class="label">Humidity</div>
+                <div class="value">≤ 60% RH</div>
+              </div>
+              <div class="storage-box">
+                <div class="icon">📦</div>
+                <div class="label">Packaging</div>
+                <div class="value">Alu-Alu Blister</div>
+              </div>
+              <div class="storage-box">
+                <div class="icon">📅</div>
+                <div class="label">Shelf Life</div>
+                <div class="value">36 Months</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ╔═══════════════════════════════╗
+       ║  SLIDE 6 — CHALLENGES         ║
+       ╚═══════════════════════════════╝ -->
+  <div class="slide" id="slide-6">
+    <div class="slide-badge">05 / CHALLENGES</div>
+    <div class="slide-inner slide-scroll">
+      <div class="anim-in eyebrow">Manufacturing &amp; Formulation</div>
+      <h2 class="anim-in">Key <span class="accent-word">Challenges</span></h2>
+      <div class="line anim-in"></div>
+
+      <div class="challenges-layout anim-in">
+        <div class="challenge-card c1">
+          <div class="ch-num">01</div>
+          <div class="ch-title">High Drug Loading</div>
+          <div class="ch-body">Metformin HCl constitutes ~72% of tablet weight. High API load limits excipient ratios, making adequate binding and compression difficult. Requires optimized granule porosity.</div>
+        </div>
+        <div class="challenge-card c2">
+          <div class="ch-num">02</div>
+          <div class="ch-title">Poor Compressibility</div>
+          <div class="ch-body">Metformin crystals have low compressibility. Direct compression is not feasible; wet granulation is mandatory to achieve target hardness of 8–12 kP without capping or lamination.</div>
+        </div>
+        <div class="challenge-card c3">
+          <div class="ch-num">03</div>
+          <div class="ch-title">Content Uniformity</div>
+          <div class="ch-body">Uneven API distribution in blend can cause dosing variability. RSD must be ≤2.0% per USP &lt;905&gt;. Poor granulation or segregation during tableting are root causes.</div>
+        </div>
+        <div class="challenge-card c4">
+          <div class="ch-num">04</div>
+          <div class="ch-title">Hygroscopicity</div>
+          <div class="ch-body">Metformin HCl is highly hygroscopic. Moisture absorption causes agglomeration, reduced flowability, and chemical degradation. Requires tight humidity control (&lt;40% RH) in manufacturing.</div>
+        </div>
+        <div class="challenge-card c5">
+          <div class="ch-num">05</div>
+          <div class="ch-title">Punch Sticking</div>
+          <div class="ch-body">API may adhere to tablet punches during compression, causing picking/sticking defects. Managed by optimizing lubricant concentration (MgSt 0.5–1%) and punch coating with PTFE.</div>
+        </div>
+        <div class="challenge-card c6">
+          <div class="ch-num">06</div>
+          <div class="ch-title">Dissolution Performance</div>
+          <div class="ch-body">Must release ≥80% drug in 30 min (Q30, USP Apparatus II, 50 rpm, pH 6.8). Disintegrant type and concentration, porosity, and coating thickness are critical variables.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ╔═══════════════════════════════╗
+       ║  SLIDE 7 — QC + SUMMARY       ║
+       ╚═══════════════════════════════╝ -->
+  <div class="slide" id="slide-7">
+    <div class="slide-badge">06 / QUALITY &amp; SUMMARY</div>
+    <div class="slide-inner slide-scroll">
+      <div class="anim-in eyebrow">Quality Control &amp; Conclusion</div>
+      <h2 class="anim-in">QC Tests &amp; <span class="accent-word">Summary</span></h2>
+      <div class="line anim-in"></div>
+
+      <div class="qc-layout anim-in">
+        <!-- QC Table -->
+        <div>
+          <div class="qc-tests">
+            <div class="qc-row header">
+              <span>QC Parameter</span>
+              <span>Acceptance Limit</span>
+              <span>Status</span>
+            </div>
+            <div class="qc-row">
+              <span>Hardness</span>
+              <span class="limit">8–12 kP</span>
+              <span class="pass">✓ PASS</span>
+            </div>
+            <div class="qc-row">
+              <span>Friability</span>
+              <span class="limit">≤ 1.0%</span>
+              <span class="pass">✓ PASS</span>
+            </div>
+            <div class="qc-row">
+              <span>Thickness</span>
+              <span class="limit">5.5 ± 0.2 mm</span>
+              <span class="pass">✓ PASS</span>
+            </div>
+            <div class="qc-row">
+              <span>Weight Variation</span>
+              <span class="limit">± 5% (USP)</span>
+              <span class="pass">✓ PASS</span>
+            </div>
+            <div class="qc-row">
+              <span>Disintegration</span>
+              <span class="limit">≤ 15 min</span>
+              <span class="pass">✓ 8 min</span>
+            </div>
+            <div class="qc-row">
+              <span>Dissolution (Q30)</span>
+              <span class="limit">≥ 80% in 30 min</span>
+              <span class="pass">✓ 92%</span>
+            </div>
+            <div class="qc-row">
+              <span>Assay (HPLC)</span>
+              <span class="limit">95.0–105.0%</span>
+              <span class="pass">✓ 99.6%</span>
+            </div>
+            <div class="qc-row">
+              <span>Content Uniformity</span>
+              <span class="limit">RSD ≤ 2.0%</span>
+              <span class="pass">✓ 1.2%</span>
+            </div>
+            <div class="qc-row">
+              <span>Related Substances</span>
+              <span class="limit">Total ≤ 0.5%</span>
+              <span class="pass">✓ 0.18%</span>
+            </div>
+            <div class="qc-row">
+              <span>Microbial Limits</span>
+              <span class="limit">TAMC ≤ 10³ CFU/g</span>
+              <span class="pass">✓ PASS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Summary + conclusion -->
+        <div class="summary-box">
+          <h3>Key Takeaways</h3>
+          <ul class="summary-points">
+            <li>Wet granulation is the preferred manufacturing method for high-dose metformin tablets due to poor compressibility of the API.</li>
+            <li>Excipient selection must balance functionality — MCC for binding, CCS for disintegration, MgSt for lubrication — without compromising dissolution.</li>
+            <li>Moisture and temperature are the most critical stability stressors; Alu-Alu blister packaging provides the best protection.</li>
+            <li>Tablet QC must cover physical, chemical, and microbiological attributes per USP/ICH standards to ensure patient safety.</li>
+            <li>Challenges like high drug load, hygroscopicity, and punch sticking require iterative formulation optimization using Design of Experiments (DoE).</li>
+            <li>Final product must meet ICH Q1A long-term (25°C/60% RH, 36 months) and accelerated (40°C/75% RH, 6 months) stability criteria before approval.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /presentation -->
+
+<!-- ── Navigation Controls ── -->
+<nav class="nav">
+  <button class="nav-btn" id="btn-prev">← Prev</button>
+  <div class="dots">
+    <div class="dot active" data-i="0"></div>
+    <div class="dot" data-i="1"></div>
+    <div class="dot" data-i="2"></div>
+    <div class="dot" data-i="3"></div>
+    <div class="dot" data-i="4"></div>
+    <div class="dot" data-i="5"></div>
+    <div class="dot" data-i="6"></div>
+  </div>
+  <span class="slide-counter" id="slide-counter">1 / 7</span>
+  <button class="nav-btn" id="btn-next">Next →</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
